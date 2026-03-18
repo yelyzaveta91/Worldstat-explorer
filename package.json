@@ -1,0 +1,26 @@
+{
+  "name": "worldstat-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "worldstat-explorer",
+  "keywords": [
+    "gatsby"
+  ],
+  "scripts": {
+    "develop": "gatsby develop",
+    "start": "gatsby develop",
+    "build": "gatsby build",
+    "serve": "gatsby serve",
+    "clean": "gatsby clean"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "d3-geo": "^3.1.1",
+    "gatsby": "^5.14.6",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "^18.2.0",
+    "react-simple-maps": "^3.0.0",
+    "topojson-client": "^3.1.0"
+  }
+}

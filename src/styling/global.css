@@ -1,0 +1,334 @@
+
+/* Header Container */
+.app-header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #848687;
+  color: white;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+/* Nav + DarkMode*/
+.nav-container {
+  display: flex;
+  align-items: center;
+  gap: 20px; 
+}
+
+.navbar {
+  display: flex;
+  gap: 20px; 
+}
+
+.darkmode-button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: white;
+  color: #5c5c5d;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.darkmode-button:hover {
+  background-color: #e0e0e0;
+}
+.darkmode-button:hover {
+  background-color: #e0e0e0;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f9fc;
+  margin: 0;
+  padding: 40px;
+}
+/* Dark mode */
+body.dark-mode {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+}
+
+body.dark-mode .country-card {
+  background-color: #2a2a2a;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode input,
+body.dark-mode select {
+  background-color: #2a2a2a;
+  color: #f0f0f0;
+  border: 1px solid #555;
+}
+
+body.dark-mode a {
+  background-color: #555;
+  color: #fff;
+}
+
+body.dark-mode .filters .p{
+color: #faf6f6;
+}
+
+/* Übersicht */
+h1 {
+  margin-bottom: 10px;
+}
+
+/* Anzahl der Länder */
+p {
+  margin-bottom: 20px;
+}
+
+/* Header Container */
+.header-container {
+  display: flex;
+  flex-direction: column; 
+  gap: 20px;              /* Abstand zwischen Header, Suche und Filter */
+  margin-bottom: 30px;    /* Abstand zum Länder-Grid */
+}
+
+/* Filters container*/
+.filters {
+  display: flex;
+  gap: 15px;           /* Abstand zwischen Filterelementen */
+  align-items: center;  /* Vertikal ausrichten */
+  flex-wrap: wrap;      /* Umbruch bei kleinen Bildschirmen */
+  margin-top: 10px;     /* Abstand von Suchleiste */
+}
+
+
+
+
+/* Dropdown Menü & Sortierung & Dark Mode Button */
+.filters input,
+.filters select,
+.filters button
+ {
+  padding: 10px 15px;
+  font-size: 15px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background-color: white;
+  transition: 0.2s;
+}
+.filters input:focus,
+.filters select:focus,
+.filters button:focus
+ {
+  outline: none;
+  border-color: #3a3b3b;
+  box-shadow: 0 0 5px #4e4f50;
+}
+.filters p {
+  margin-left: auto;
+  font-weight: bold;
+  color: #333;
+}
+/* Dark Mode Button größer */
+.filters button {
+  min-width: 120px;
+  font-weight: bold;
+}
+
+/* Dropdown Menü */
+select {
+  padding: 10px 12px;
+  font-size: 15px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background-color: white;
+}
+
+/* Statistics Link */
+a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: white;
+  background-color: #a8a9ab;
+  padding: 10px 15px;
+  border-radius: 20px;
+  transition: 0.2s;
+}
+
+a:hover {
+  background-color: #5b5c5d;
+}
+
+/* Grid für Länder */
+.country {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* Länderkarte */
+.country-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: 0.2s;
+}
+
+.country-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Flagge */
+.country-card img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+/* Statistics Tabelle */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  font-size: 16px;
+}
+
+thead {
+  background-color: #a8a9ab;
+  color: white;
+}
+
+th,
+td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+th {
+  font-weight: bold;
+}
+
+tbody tr {
+  border-bottom: 1px solid #ddd;
+  transition: background 0.2s;
+}
+
+tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+/* Zebra stripes */
+tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+/* Link styling */
+a {
+  display: inline-block;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.chart-container {
+  width: 900px;
+  height: 500px;
+}
+
+
+
+.modal {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 400px;
+  position: relative;
+}
+
+/* Overlay mit Halbtransparenz */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* halbtransparent */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Modal-Inhalt */
+.modal-content {
+  background-color: white;
+  padding: 25px 35px;
+  border-radius: 12px;
+  max-width: 450px;
+  width: 90%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  position: relative;
+  animation: slideUp 0.3s ease;
+}
+
+/* Close-Button */
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 20px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* Flagge */
+.modal-flag {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+/* Dichte-Badge */
+.density-badge {
+  padding: 3px 8px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+}
+
+/* Favorit-Button */
+.favorite-button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background-color: white;
+  transition: 0.2s;
+}
+
+.favorite-button.active {
+  background-color: lightgreen;
+}
+
+/* Animationen */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideUp {
+  from {transform: translateY(30px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
