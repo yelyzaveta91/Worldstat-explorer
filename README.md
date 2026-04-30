@@ -3,7 +3,7 @@ Die Anwendung wurde mit React und Gatsby entwickelt und nutzt die REST Countries
 
 # Ziel des Projekts ist es, geografische und statistische Informationen übersichtlich und interaktiv darzustellen.
 
- # Funktionen
+ ## Funktionen
  Suche nach Ländern in Echtzeit
  Filter nach Regionen (Europa, Asien, Afrika, Amerika, Ozeanien)
  Sortierung nach Bevölkerung, Fläche und Bevölkerungsdichte
@@ -14,7 +14,7 @@ Die Anwendung wurde mit React und Gatsby entwickelt und nutzt die REST Countries
  Infinite Scroll (automatisches Nachladen von Ländern)
  Statistikseite mit Diagramm (Chart.js)
 
-# Verwendete Technologien
+## Verwendete Technologien
 React (Class Components & Hooks)
 Gatsby
 JavaScript (ES6+)
@@ -23,12 +23,12 @@ Chart.js
 react-simple-maps
 REST Countries API
 
-# API
+## API
 
 Die Daten stammen von der REST Countries API:
 https://restcountries.com
 
-# Projektstruktur
+## Projektstruktur
 
 src/
 ├── components/
@@ -47,10 +47,14 @@ src/
 ├── styling/
 │ ├── global.css
 
-# Lernziele
+## Lernziele
 Arbeiten mit REST APIs
 React State und Props verstehen
 Filter- und Sortierlogik implementieren
 Interaktive UI-Komponenten bauen
 Datenvisualisierung mit Chart.js
 Multi-Page Struktur mit Gatsby
+
+## Live Demo
+
+https://monumental-vacherin-cfd93b.netlify.app/
